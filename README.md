@@ -1,6 +1,6 @@
 
 <div id="header" align="center">    
-  <img src="https://github.com/Aelkoulali/Aelkoulali/blob/main/Images/AvatarTransparent.png" width="250" alt="profile image" />
+  <img src="https://github.com/Aelkoulali/Aelkoulali/blob/main/Images/Banner" width="250" alt="profile" />
 </div>
 <h1 align="center">👋 Hi there! Welcome to my digital workspace!</h1>
 <div>
