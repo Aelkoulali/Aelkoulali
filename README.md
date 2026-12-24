@@ -1,41 +1,66 @@
 
-<div id="header" align="center"> 
-  <img src="https://github.com/Aelkoulali/Aelkoulali/blob/main/Images/51607.jpg" width="100%" height="250" />
-  <img src="https://github.com/Aelkoulali/Aelkoulali/blob/main/Images/AvatarTransparent.png" width="250" alt="profile picture" />
+<div id="header" align="center">    
+  <img src="https://github.com/Aelkoulali/Aelkoulali/blob/main/Images/AvatarTransparent.png" width="250" alt="profile image" />
 </div>
 <h1 align="center">👋 Hi there! Welcome to my digital workspace!</h1>
 <div>
-
-###
-
 <h2 align="left">About me</h2>
 
 ###
-<p align="left">I'm Abdellah, a web developer passionate about coding, learning and building a meaningful projects.</P>
+<p align="left">I’m Abdellah, a web developer passionate about building and deploying real-world web applications.<br>
+I learn by shipping projects with JavaScript, React/Vue, and Node.js, while improving code quality, reliability, and performance.<br>
+I’m currently looking for a front-end / web developer role.</P>
   
 ###
-<h2 align="left">Skills</h2>
+<div align="left">
+
+<h2 align="left">Technical skills</h2>
 
 ###
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vite/vite-original.svg" height="30" alt="vite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
+### Frontend
+
+ <img src="https://skills.syvixor.com/api/icons?i=javascript&perline=12&radius=40" alt="javascript icon"  />  
+ <img src="https://skills.syvixor.com/api/icons?i=reactjs&perline=12&radius=40" alt="react icon"  />
+ <img src="https://skills.syvixor.com/api/icons?i=vuejs&perline=12&radius=40" alt="vue icon"  />
+ <img src="https://skills.syvixor.com/api/icons?i=tailwindcss&perline=12&radius=40" alt="tailwindcss icon"  />
+ <img src="https://skills.syvixor.com/api/icons?i=bootstrap&perline=12&radius=40" alt="bootstrap icon"  />
+ <img src="https://skills.syvixor.com/api/icons?i=sass&perline=12&radius=40" alt="sass icon"  />
+
+### Backend
+
+ <img src="https://skills.syvixor.com/api/icons?i=nodejs&perline=12&radius=40" alt="nodejs icon"  />
+ <img src="https://skills.syvixor.com/api/icons?i=expressjs&per" line="12&" radius="40" alt="express icon" />
+
+### Data / Databases
+
+ <img src="https://skills.syvixor.com/api/icons?i=mysql&perline=12&radius=40"  alt="mysql icon"  />  
+ <img src="https://skills.syvixor.com/api/icons?i=mongodb&perline=12&radius=40"  alt="mongodb icon"  />
+ 
+
+### Cloud / Deployment
+
+ <img src="https://skills.syvixor.com/api/icons?i=amazonwebservices&perline=12&radius=40"  alt="amazon web service icon"  />  
+ <img src="https://skills.syvixor.com/api/icons?i=azure&perline=12&radius=40"  alt="azure icon"  />
+
+### Tools
+
+<img src="https://skills.syvixor.com/api/icons?i=git&perline=12&radius=40" alt="git icon"  />  
+<img src="https://skills.syvixor.com/api/icons?i=visualstudiocode&perline=12&radius=40"  alt="vscode icon"  />  
+<img src="https://skills.syvixor.com/api/icons?i=figma&perline=12&radius=40"  alt="figma icon" />  
+<img src="https://skills.syvixor.com/api/icons?i=adobephotoshop&perline=12&radius=40"  alt="photoshop icon"  />
+
 </div>
 
 ###
+<h2 align="left">Soft skills</h2>
+✅ Strong communication (PRs, code reviews, tradeoffs) <br>
+✅ Time management and organization <br>
+✅ Adaptability and willingness to learn new technologies <br>
+✅ Attention to detail and quality assurance (clean code, testing/CI if applicable)
+
+###
+<h2 align="left">Language skills level</h2>
+ 🇫🇷  Native <br>
+ 🇸🇦  Native <br>
+ 🇺🇸  Advanced <br>
+ 🇪🇸  Upper-intermediate
