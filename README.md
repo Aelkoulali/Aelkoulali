@@ -7,7 +7,7 @@
 <h2 align="left">About me</h2>
 
 ###
-<p align="left">I’m Abdellah, a web developer passionate about building and deploying real-world web applications.<br>
+<p align="left">My name is Abdellah, a web developer passionate about building and deploying real-world web applications.<br>
 I’m currently looking for a front-end / web developer role.</P>
   
 ###
