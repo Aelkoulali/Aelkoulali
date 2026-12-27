@@ -8,7 +8,6 @@
 
 ###
 <p align="left">I’m Abdellah, a web developer passionate about building and deploying real-world web applications.<br>
-
 I’m currently looking for a front-end / web developer role.</P>
   
 ###
