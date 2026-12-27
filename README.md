@@ -8,7 +8,7 @@
 
 ###
 <p align="left">I’m Abdellah, a web developer passionate about building and deploying real-world web applications.<br>
-I learn by shipping projects with JavaScript, React/Vue, and Node.js, while improving code quality, reliability, and performance.<br>
+
 I’m currently looking for a front-end / web developer role.</P>
   
 ###
