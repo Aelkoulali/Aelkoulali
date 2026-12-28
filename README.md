@@ -8,8 +8,8 @@
 
 ###
 <p align="left">
-  Hi, I’m Abdellah 👋
-Web developer passionate about building and deploying real-world web applications.
+  Hi, I’m Abdellah 👋<br>
+  Web developer passionate about building and deploying real-world web applications.
 
    - Currently looking for a front-end or web developer role
    - Building projects with React and Vue.js
