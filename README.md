@@ -14,7 +14,7 @@ Web developer passionate about building and deploying real-world web application
    - Currently looking for a front-end or web developer role
    - Building projects with React and Vue.js
    - Check out my pinned projects below
-   - Reach me: 
+   - Reach me: https://fr.linkedin.com/in/abdellah-el-koulali-223755203
   
 ###
 <div align="left">
