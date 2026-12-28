@@ -7,8 +7,15 @@
 <h2 align="left">About me</h2>
 
 ###
-<p align="left">My name is Abdellah, a web developer passionate about building and deploying real-world web applications.<br>
-I’m currently looking for a front-end / web developer role.</P>
+<p align="left">
+  Hi, I’m Abdellah 👋
+Web developer passionate about building and deploying real-world web applications.
+
+    Currently looking for a front-end or web developer role
+    Building projects with React and Vue.js
+    Check out my pinned projects below
+    Reach me: [email or LinkedIn link]
+</P>
   
 ###
 <div align="left">
