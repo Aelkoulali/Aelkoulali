@@ -8,7 +8,7 @@
 
 ###
 <p align="left">
-  Hi, I’m Abdellah,<br>
+  👋 Hi, I’m Abdellah,<br>
   Web developer passionate about building and deploying real-world web applications.
 
    - Currently looking for a front-end or web developer role
