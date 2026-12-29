@@ -8,7 +8,7 @@
 ###
 <p align="left">
  👋 Hi, I’m Abdellah,<br>
-  Web developer passionate about building and deploying real-world web applications.
+  A web developer passionate about building and deploying real-world applications designs, develops, tests, and maintains browser-based software that solves practical problems.
 
    - Currently looking for a front-end or web developer role
    - Building projects with React and Vue.js
