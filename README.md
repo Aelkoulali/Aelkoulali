@@ -1,6 +1,6 @@
 
 <div id="header" align="center">    
-  <img src="https://github.com/Aelkoulali/Aelkoulali/blob/main/Images/Banner.jpeg"  alt="Top_banner" />
+  <img src="https://github.com/Aelkoulali/Aelkoulali/blob/main/Images/Banner.jpeg"  alt="Crafting Seamless Web Experiences Banner" />
 </div>
 <div>
 <h2 align="left">About me</h2>
