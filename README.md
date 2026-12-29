@@ -2,7 +2,7 @@
 <div id="header" align="center">    
   <img src="https://github.com/Aelkoulali/Aelkoulali/blob/main/Images/Banner.jpeg"  alt="Top_banner" />
 </div>
-<h1 align="center">👋 Hi there! Welcome to my digital workspace!</h1>
+
 <div>
 <h2 align="left">About me</h2>
 
