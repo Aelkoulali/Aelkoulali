@@ -20,7 +20,8 @@
 
 ###
 ### Frontend
-
+ <img src="https://skills.syvixor.com/api/icons?i=reactjs&perline=12&radius=40" alt="react icon"  />
+ <img src="https://skills.syvixor.com/api/icons?i=vuejs&perline=12&radius=40" alt="vue icon"  />
  <img src="https://skills.syvixor.com/api/icons?i=javascript&perline=12&radius=40" alt="javascript icon"  />  
  <img src="https://skills.syvixor.com/api/icons?i=reactjs&perline=12&radius=40" alt="react icon"  />
  <img src="https://skills.syvixor.com/api/icons?i=vuejs&perline=12&radius=40" alt="vue icon"  />
