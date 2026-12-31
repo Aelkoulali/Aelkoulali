@@ -57,7 +57,7 @@
 <h2 align="left">Soft skills</h2>
 ✅ Communication and collaboration <br>
 ✅ <br>
-✅ Adaptability and willingness to learn new technologies <br>
+✅ <br>
 ✅ Attention to detail and quality assurance (clean code, testing/CI if applicable)
 
 ###
