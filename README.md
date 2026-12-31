@@ -58,7 +58,7 @@
 ✅ Communication and collaboration <br>
 ✅ <br>
 ✅ <br>
-✅ Attention to detail and quality assurance (clean code, testing/CI if applicable)
+✅ 
 
 ###
 <h2 align="left">Language skills level</h2>
