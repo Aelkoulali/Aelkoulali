@@ -55,7 +55,7 @@
 
 ###
 <h2 align="left">Soft skills</h2>
-✅ Strong communication (PRs, code reviews, tradeoffs) <br>
+✅ Communication and collaboration <br>
 ✅ Time management and organization <br>
 ✅ Adaptability and willingness to learn new technologies <br>
 ✅ Attention to detail and quality assurance (clean code, testing/CI if applicable)
