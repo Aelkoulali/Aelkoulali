@@ -13,7 +13,7 @@
 ###
 <div align="left">
 
-<h2 align="left">Technical skills</h2>
+<h2 align="left">Skills</h2>
 
 ###
 ### Frontend
