@@ -46,7 +46,6 @@
 
 </div>
 
-
 ###
 <h2 align="left">Language skills level</h2>
  🇫🇷  Native <br>
