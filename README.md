@@ -58,7 +58,7 @@
 ✅ Communication and collaboration <br>
 ✅ <br>
 ✅ <br>
-✅ 
+
 
 ###
 <h2 align="left">Language skills level</h2>
