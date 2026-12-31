@@ -4,7 +4,7 @@
 </div>
 <div>
 <h2 align="left">About me</h2>
-
+  
 ###
 <p align="left">
 👋 Hi, I’m Abdellah,<br>
@@ -26,7 +26,6 @@
  <img src="https://skills.syvixor.com/api/icons?i=sass&perline=12&radius=40" alt="sass icon"  />
 
 ### Backend
-
  <img src="https://skills.syvixor.com/api/icons?i=nodejs&perline=12&radius=40" alt="nodejs icon"  />
  <img src="https://skills.syvixor.com/api/icons?i=expressjs&per" line="12&" radius="40" alt="express icon" />
 
