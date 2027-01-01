@@ -7,7 +7,7 @@
   
 ###
 <p align="left">
-👋 Hi, I’m Abdellah,<br>
+👋 Hi, I’m Abdellah, <br>
   A web developer passionate about building and deploying real-world applications designs, develops, tests, and maintains browser-based software that solves practical problems.   
   
 ###
